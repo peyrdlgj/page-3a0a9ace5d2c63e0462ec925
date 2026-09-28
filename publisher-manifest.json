@@ -1,0 +1,123 @@
+{
+  "version": 2,
+  "template_version": "7ffa5ebee0a6d05c86c7",
+  "page_size": 20,
+  "site_id": "0123fd1be1d2e18ab9c4c2a5",
+  "owner": "peyrdlgj",
+  "repo": "page-3a0a9ace5d2c63e0462ec925",
+  "title": "快柠檬",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "3a0a9ace5d2c63e0462ec925",
+      "a": "快柠檬",
+      "b": "",
+      "entity": "快柠檬",
+      "brand": "快柠檬",
+      "separator": "",
+      "path": "index.html",
+      "hash": "710d68e6dffa0daf497b323acaf512ddcea6cb03aaf920d05eb5e49f4c444322",
+      "content": {
+        "keyword1": "快柠檬",
+        "keyword2": "",
+        "primary_entity": "快柠檬",
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "快柠檬提供专业VPN网络加速器服务，官方客户端下载，支持多种流量套餐和设备在线，助力畅享高速稳定网络体验。",
+          "AI_DESCRIPTION": "快柠檬提供专业VPN网络加速器服务，官方客户端下载，支持多种流量套餐和设备在线，助力畅享高速稳定网络体验。"
+        },
+        "_brand_page": {
+          "version": 1,
+          "body": "\n\n\n    \n    \n    \n    \n    \n    \n    \n    \n    \n    <style>\n        :root {\n            --bg: #FAF6F0;\n            --text: #222222;\n            --accent: #2E7D32;\n            --green: #4CAF50;\n        }\n        body {\n            font-family: system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif;\n            margin: 0;\n            padding: 0;\n            background-color: var(--bg);\n            color: var(--text);\n            line-height: 1.7;\n        }\n        .container {\n            max-width: 1200px;\n            margin: 0 auto;\n            padding: 20px;\n        }\n        header {\n            background: var(--accent);\n            color: white;\n            padding: 1rem 0;\n        }\n        .logo {\n            font-size: 1.8rem;\n            font-weight: bold;\n        }\n        nav a {\n            color: white;\n            margin: 0 1rem;\n            text-decoration: none;\n        }\n        main {\n            display: grid;\n            grid-template-columns: 2fr 1fr;\n            gap: 2rem;\n            margin-top: 2rem;\n        }\n        .content {\n            background: white;\n            padding: 2rem;\n            border-radius: 8px;\n            box-shadow: 0 2px 10px rgba(0,0,0,0.05);\n        }\n        .sidebar {\n            background: white;\n            padding: 2rem;\n            border-radius: 8px;\n            box-shadow: 0 2px 10px rgba(0,0,0,0.05);\n        }\n        h1 {\n            color: var(--accent);\n            font-size: 2.8rem;\n            margin-bottom: 1rem;\n        }\n        h2 {\n            color: var(--accent);\n            font-size: 1.8rem;\n            margin: 2rem 0 1rem;\n        }\n        p {\n            margin-bottom: 1rem;\n        }\n        ul, ol {\n            padding-left: 1.5rem;\n        }\n        li {\n            margin-bottom: 0.8rem;\n        }\n        details {\n            background: #f0f0f0;\n            padding: 1rem;\n            border-radius: 6px;\n            margin-bottom: 1rem;\n        }\n        summary {\n            font-weight: bold;\n            cursor: pointer;\n            color: var(--accent);\n        }\n        .plan-card {\n            border: 1px solid #ddd;\n            padding: 1.5rem;\n            margin-bottom: 1rem;\n            border-radius: 8px;\n        }\n        .plan-card.featured {\n            border-color: var(--accent);\n            background: #f8f4e8;\n        }\n    </style>\n\n\n    <header>\n        <div class=\"container\">\n            <div class=\"logo\">快柠檬</div>\n            <nav>\n                <a href=\"#intro\">首页</a>\n                <a href=\"#scenarios\">使用场景</a>\n                <a href=\"#howto\">操作指南</a>\n                <a href=\"#plans\">套餐对比</a>\n                <a href=\"#faq\">FAQ</a>\n                <a href=\"#download\">客户端下载</a>\n            </nav>\n        </div>\n    </header>\n    <main>\n        <div class=\"content\">\n            <h1>快柠檬</h1>\n            <h2 id=\"intro\">品牌简介</h2>\n            <p>快柠檬是一款高效稳定的VPN网络加速器，致力于为用户提供快速可靠的互联网连接体验。</p>\n            <h2 id=\"scenarios\">使用场景</h2>\n            <p>适用于日常浏览、在线游戏、视频观看、远程办公等多种网络需求。</p>\n            <h2 id=\"howto\">操作说明</h2>\n            <ol>\n                <li>访问官网下载客户端</li>\n                <li>注册账号并完成验证</li>\n                <li>选择合适的节点进行连接</li>\n                <li>享受高速网络加速服务</li>\n            </ol>\n            <h2 id=\"plans\">套餐选择与对比</h2>\n            {{PLANS_HTML}}\n            <h2 id=\"download\">客户端下载</h2>\n            {{CLIENTS_HTML}}\n            <h2 id=\"faq\">常见问题</h2>\n            <details>\n                <summary>什么是快柠檬VPN？</summary>\n                快柠檬VPN是一款专业的网络加速器，提供高速稳定的连接和便捷的客户端体验。\n            </details>\n            <details>\n                <summary>如何下载并安装客户端？</summary>\n                请访问官网，点击下载对应平台的客户端，按照提示进行安装即可。\n            </details>\n            <details>\n                <summary>支持哪些设备？</summary>\n                支持Windows、macOS、Android、iOS、Linux等多种主流操作系统。\n            </details>\n            <details>\n                <summary>如何解锁流媒体平台？</summary>\n                旗舰版及以上套餐支持全节点原生流媒体解锁，普通版支持基础解锁。\n            </details>\n            <details>\n                <summary>售后服务如何？</summary>\n                提供7x24优先工单支持，团队版有专属客户经理服务。\n            </details>\n        </div>\n        <div class=\"sidebar\">\n            <p>快速导航至套餐详情与下载入口</p>\n        </div>\n    </main>\n\n",
+          "hash": "b367f2b9420e5daea91edaeb708a049010b7dd02553e82f39f65fd49e50e2fef",
+          "seo": {
+            "title": "快柠檬 VPN 加速器 官网下载 | 高速节点加速服务",
+            "keywords": "快柠檬VPN, VPN加速器, 机场订阅, 客户端下载, 节点加速",
+            "description": "快柠檬提供专业VPN网络加速器服务，官方客户端下载，支持多种流量套餐和设备在线，助力畅享高速稳定网络体验。"
+          },
+          "provider": "grok"
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "hj8894.cn",
+    "host": "home.hj8894.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804"
+  },
+  "friendlinks": [
+    {
+      "host": "hj8894.cn",
+      "url": "https://hj8894.cn/",
+      "label": "GuGuEx",
+      "apex": "hj8894.cn",
+      "kind": null,
+      "identity": "wsjegvw/page-02ce48f813fce8273c681e4a"
+    },
+    {
+      "host": "00ah6.cn",
+      "url": "https://00ah6.cn/",
+      "label": "SSHUB",
+      "apex": "00ah6.cn",
+      "kind": null,
+      "identity": "erjwrgjj/page-6141714b7a0f264666643c94"
+    },
+    {
+      "host": "01kmph.cn",
+      "url": "https://01kmph.cn/",
+      "label": "WeGo",
+      "apex": "01kmph.cn",
+      "kind": null,
+      "identity": "wbwftxwku/page-680ee6fa2562d6d22ba5a121"
+    }
+  ],
+  "file_hashes": {
+    "index.html": "7eaff9cccf1012e08fa60f413152d47bf956c57e3dfb0fc2b54a82afc6888971",
+    "sitemap.xml": "9a23545382759b46b6b20d6c97a1548a8b60641aef331dd69d5eae06fe6e83cf",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "cda8520c442ae7da056bb5da830891d2bdccb1296f782f02beb64bc018f8a6f5",
+    "robots.txt": "513dfbbdb6e765a77205af3ec768439e47373fc9498f1300b0b3e1004af3bc8b",
+    "4619bc1c9c6e2d5d0223ecb8836704a4.txt": "7ed8ba30c5e23b0d2ab8e05638baaeb0c35c681f4c6fc475ffc285e3af785a75"
+  },
+  "revision": "65235db0908132c1ad399b31cc27274f957d7daedf5df52a5f6b0543f30bf446"
+}
